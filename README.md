@@ -157,19 +157,6 @@ Each seller exposes:
 
 ---
 
-## Jupyter notebook
-
-A self-contained notebook version is included at `../retail_sim_notebook.ipynb`.
-
-```bash
-pip install jupyter nest_asyncio
-python3.11 -m jupyter notebook ../retail_sim_notebook.ipynb
-```
-
-Run all cells top-to-bottom — servers start automatically inside the notebook.
-
----
-
 ## Logs
 
 Every message — RFQ, counter-offer, order confirmation — is logged to `conversations.log` in the project root. The CLI output uses ANSI colours; the log file is plain text.
